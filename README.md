@@ -1,2 +1,2 @@
 # RSI
-Manuscripts for RSI
+Manuscripts for RSI — Hamsini Ramanathan
